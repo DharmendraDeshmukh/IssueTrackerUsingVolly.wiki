@@ -49,6 +49,25 @@ Create a custom row layout XML file to visualize the item
 Create a RecyclerView.Adapter and ViewHolder to render the item
 Bind the adapter to the data source to populate the RecyclerView
 
+
+RecyclerView is very similar to the ListView and we can use them in the same way:
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:paddingLeft="@dimen/activity_horizontal_margin"
+          android:paddingRight="@dimen/activity_horizontal_margin"
+          android:paddingTop="@dimen/activity_vertical_margin"
+          android:paddingBottom="@dimen/activity_vertical_margin"
+          tools:context=".MyActivity">
+          <android.support.v7.widget.RecyclerView
+                 android:id="@+id/cardList"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+           />    
+    </RelativeLayout>
+
 Need to Add dependancy in build.gradle
     compile 'com.android.support:recyclerview-v7:23.2.1'
 
