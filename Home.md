@@ -1,6 +1,6 @@
 Welcome to the IssueTrackerUsingVolly wiki!
 
-** ** RecyclerView in detail****
+# ** RecyclerView in detail**
 
 
 The RecyclerView was introduced with Google’s material design in Android 5.0 Lollipop.
@@ -11,7 +11,7 @@ The idea of view recycling has been in Android since version 1 in the form of th
 
 The RecyclerView is a more flexible pattern of view recycling than ListViews and GridViews.
 
-Required ViewHolder in Adapters - ListView adapters do not require the use of the ViewHolder pattern to improve performance. In contrast, implementing an adapter for RecyclerView requires the use of the ViewHolder pattern.
+ Required ViewHolder in Adapters - ListView adapters do not require the use of the ViewHolder pattern to improve performance. In contrast, implementing an adapter for RecyclerView requires the use of the ViewHolder pattern.
 Customizable Item Layouts - ListView can only layout items in a vertical linear arrangement and this cannot be customized. In contrast, the RecyclerView has a RecyclerView.LayoutManager that allows any item layouts including horizontal lists or staggered grids.
 Easy Item Animations - ListView contains no special provisions through which one can animate the addition or deletion of items. In contrast, the RecyclerView has the RecyclerView.ItemAnimator class for handling item animations.
 Manual Data Source - ListView had adapters for different sources such as ArrayAdapter and CursorAdapter for arrays and database results respectively. In contrast, the RecyclerView.Adapter requires a custom implementation to supply the data to the adapter.
@@ -19,26 +19,29 @@ Manual Item Decoration - ListView has the android:divider property for easy divi
 Manual Click Detection - ListView has a AdapterView.OnItemClickListener interface for binding to the click events for individual items in the list. In contrast, RecyclerView only has support for RecyclerView.OnItemTouchListener which manages individual touch events but has no built-in click handling.
 Components of a RecyclerView
 
-LayoutManagers
+# LayoutManagers
 
 A RecyclerView needs to have a layout manager and an adapter to be instantiated. A layout manager positions item views inside a RecyclerView and determines when to reuse item views that are no longer visible to the user.
 
 RecyclerView provides these built-in layout managers:
 
-LinearLayoutManager shows items in a vertical or horizontal scrolling list.
-GridLayoutManager shows items in a grid.
-StaggeredGridLayoutManager shows items in a staggered grid.
+# LinearLayoutManager 
+shows items in a vertical or horizontal scrolling list.
+# GridLayoutManager 
+shows items in a grid.
+# StaggeredGridLayoutManager
+shows items in a staggered grid.
 To create a custom layout manager, extend the RecyclerView.LayoutManager class.
 
 
-RecyclerView.Adapter
+# RecyclerView.Adapter
 
 RecyclerView includes a new kind of adapter. It’s a similar approach to the ones you already used, but with some peculiarities, such as a required ViewHolder.
 ItemAnimator
 
 RecyclerView.ItemAnimator will animate ViewGroup modifications such as add/delete/select that are notified to adapter 
 
-Using the RecyclerView
+# Using the RecyclerView
 
 Using a RecyclerView has the following key steps:
 
